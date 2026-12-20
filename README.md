@@ -16,8 +16,15 @@ echte Domain daher vor der ersten Einladung festlegen und in `.env` als
 
 ```bash
 cp .env.example .env   # APP_DOMAIN anpassen
+mkdir -p data && sudo chown 1993:1993 data
 docker compose up -d --build
 ```
+
+Der Container läuft ohne Root als Nutzer `deno` (UID/GID 1993), ohne
+Capabilities und mit schreibgeschütztem Dateisystem. Schreiben darf er nur in
+`./data`; das Verzeichnis muss deshalb vorab UID 1993 gehören (siehe oben).
+Bestehende Installationen sind schon richtig eingerichtet, weil der frühere
+Start das Verzeichnis selbst auf `deno` umgestellt hat.
 
 Der Container lauscht auf `127.0.0.1:8000`. **HTTPS** übernimmt der eigene
 Reverse-Proxy (z. B. Caddy/nginx), der `APP_DOMAIN` auf diesen Port

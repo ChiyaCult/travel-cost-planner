@@ -7,4 +7,13 @@ services:
     ports:
       - "127.0.0.1:8000:8000" # nur lokal; HTTPS macht der Reverse-Proxy
     volumes:
-      - ./data:/data
+      - ./data:/data # muss dem Container-Nutzer deno (UID 1993) gehören, siehe README
+    # Härtung: läuft als deno (nicht root), ohne Capabilities und mit
+    # schreibgeschütztem Dateisystem; schreiben darf die App nur nach /data.
+    read_only: true
+    tmpfs:
+      - /tmp
+    cap_drop:
+      - ALL
+    security_opt:
+      - no-new-privileges:true

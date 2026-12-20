@@ -2,6 +2,17 @@
 
 Alle nennenswerten Änderungen an der App, neueste zuerst.
 
+## 2026-12-20
+
+### Sicherheit
+
+- Der Server läuft im Container nicht mehr als root, ohne Capabilities und mit
+  schreibgeschütztem Dateisystem; `./data` muss dafür UID 1993 gehören
+
+### Intern
+
+- Abhängigkeiten aktualisiert: Deno 2.9.9, Hono 5, SimpleWebAuthn 14.2
+
 ## 2026-10-24
 
 ### Neu

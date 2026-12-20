@@ -1,9 +1,9 @@
 {
   "version": "5",
   "specifiers": {
-    "jsr:@hono/hono@^4.6.0": "4.13.8",
-    "jsr:@simplewebauthn/server@^14.0.2": "14.0.2",
-    "jsr:@std/assert@1": "1.0.19",
+    "jsr:@hono/hono@^5.0.3": "5.0.3",
+    "jsr:@simplewebauthn/server@^14.2.1": "14.2.1",
+    "jsr:@std/assert@^1.0.19": "1.0.19",
     "jsr:@std/internal@^1.0.12": "1.0.14",
     "npm:@hexagon/base64@^1.1.27": "1.1.28",
     "npm:@levischuck/tiny-cbor@~0.2.2": "0.2.11",
@@ -18,11 +18,11 @@
     "npm:reflect-metadata@~0.2.2": "0.2.2"
   },
   "jsr": {
-    "@hono/hono@4.13.8": {
-      "integrity": "bbb566d9ebb81e74c0d7eeff1f9221ba9f3fda6f1832e5ca66cbddcecb2f7fec"
+    "@hono/hono@5.0.3": {
+      "integrity": "4eb0206bf0450fec6b0801dfb9e8dc31168378ef3b06bcce696074b6614366cf"
     },
-    "@simplewebauthn/server@14.0.2": {
-      "integrity": "ce24daad52718fb7aff2c74eb4e1a419ae782dd130bfb9dfefda01cac3766dd1",
+    "@simplewebauthn/server@14.2.1": {
+      "integrity": "817008ce7ee426e41b16ccf9f5ca35c10e7272d9e405017631414fab4c99d812",
       "dependencies": [
         "npm:@hexagon/base64",
         "npm:@levischuck/tiny-cbor",
@@ -243,9 +243,9 @@
   },
   "workspace": {
     "dependencies": [
-      "jsr:@hono/hono@^4.6.0",
-      "jsr:@simplewebauthn/server@^14.0.2",
-      "jsr:@std/assert@1"
+      "jsr:@hono/hono@^5.0.3",
+      "jsr:@simplewebauthn/server@^14.2.1",
+      "jsr:@std/assert@^1.0.19"
     ]
   }
 }
