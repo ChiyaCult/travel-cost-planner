@@ -1,5 +1,5 @@
 services:
-  app:
+  split:
     build: .
     restart: unless-stopped
     environment:
